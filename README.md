@@ -3,7 +3,9 @@
 This repository contains the implementation of a digital control system for **position and speed control of a DC motor**, developed as part of an academic project and documented in a peer-reviewed paper and a technical report.
 
 The project focuses on the **embedded implementation** of control algorithms on a **PIC16F1718 microcontroller**, integrating sensing, real-time control, actuation via PWM, and user interaction through serial communication and local visualization.
+
 ![Texto alternativo](Imagenes/planta-frontal.png)
+
 ---
 
 ## 📖 Project Overview
