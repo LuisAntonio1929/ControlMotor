@@ -41,6 +41,10 @@ The implementation emphasizes **clarity, modularity, and real-time determinism**
   - Push buttons
 - **Communication:** UART (via MAX3232)
 
+<p align="center">
+  <img src="Imagenes/picd.png" alt="Asignacion de pines" width="300">
+</p>
+
 ---
 
 ## 🧠 Control Architecture
@@ -119,6 +123,10 @@ Local feedback is provided through:
 - LCD display
 - Status LEDs
 
+<p align="center">
+  <img src="Imagenes/modo-pos.jpg" alt="Prueba de LEDs" width="300">
+</p>
+
 ---
 
 ## 📊 Experimental Validation
@@ -130,6 +138,10 @@ The implementation was experimentally validated on the MF2024 unit, demonstratin
 - Clear trade-offs between control performance and computational cost
 
 Execution-time profiling confirms that even the most demanding control configurations remain well below the sampling deadline.
+
+<p align="center">
+  <img src="Imagenes/resp-pos.jpg" alt="Validacion de la planta" width="300">
+</p>
 
 ---
 
