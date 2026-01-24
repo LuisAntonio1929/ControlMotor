@@ -42,7 +42,7 @@ The implementation emphasizes **clarity, modularity, and real-time determinism**
 - **Communication:** UART (via MAX3232)
 
 <p align="center">
-  <img src="Imagenes/picd.png" alt="Asignacion de pines" width="300">
+  <img src="Imagenes/picd.png" alt="Asignacion de pines" width="600">
 </p>
 
 ---
@@ -140,7 +140,7 @@ The implementation was experimentally validated on the MF2024 unit, demonstratin
 Execution-time profiling confirms that even the most demanding control configurations remain well below the sampling deadline.
 
 <p align="center">
-  <img src="Imagenes/resp-pos.jpg" alt="Validacion de la planta" width="300">
+  <img src="Imagenes/resp-pos.jpg" alt="Validacion de la planta" width="600">
 </p>
 
 ---
