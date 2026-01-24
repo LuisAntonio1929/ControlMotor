@@ -4,7 +4,9 @@ This repository contains the implementation of a digital control system for **po
 
 The project focuses on the **embedded implementation** of control algorithms on a **PIC16F1718 microcontroller**, integrating sensing, real-time control, actuation via PWM, and user interaction through serial communication and local visualization.
 
-![Texto alternativo](Imagenes/planta-frontal.png)
+<p align="center">
+  <img src="Imagenes/planta-frontal.png" alt="Vista frontal de la planta" width="600">
+</p>
 
 ---
 
